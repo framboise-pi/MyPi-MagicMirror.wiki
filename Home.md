@@ -17,10 +17,9 @@ Welcome to the MyPiMagicMirror wiki !
 
 ### What ressources are used ?
 > what I have in lxtask manager :
-* MPMM : 31MB RSS & 59.4MB Virtual
-> compared to the ressources to use MagicMirror2 :
-* PM2 : is using 43.2MB & 166.9MB
-* MagicMirror2 :
+* MPMM : approx 40MB RAM and low CPU
+> compared to the ressources to use MagicMirror2 (with a bunch of modules) :
+* PM2/electron/... : approx 200MB and CPU 70% peaks
 
 ### How to able/disable Sensehat and other modules ?
 
