@@ -13,7 +13,7 @@ Welcome to the MyPiMagicMirror wiki !
 ### What hardware are you developping on ?
 > A raspberry Pi 3B+ is used to run the code. The display is a 900x1600 portrait LCD display behind a mirror.
 > Once MPMM will have all the function I use from MagicMirror2, the hardware for coding will be a Raspberry Zero W.
-> on this work, I'm using Geany and full Raspbian distrib.
+> on this work, I'm using Geany and full Raspbian distrib and VNC.
 
 ### What ressources are used ?
 > what I have in lxtask manager :
