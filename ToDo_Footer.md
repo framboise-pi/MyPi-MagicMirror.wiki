@@ -9,3 +9,4 @@
   - SNCF/RATP
   * MPMM wiki update
 * social preview pic (raspberry in a mirror)
+* donate button/link
