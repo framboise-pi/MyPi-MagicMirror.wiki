@@ -7,6 +7,7 @@
   - Weather
   - AirParif
   - SNCF/RATP
+ - MYSQL requests to display (custom tasks or else)
   * MPMM wiki update
 * social preview pic (raspberry in a mirror)
 * donate button/link
